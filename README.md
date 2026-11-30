@@ -1,9 +1,13 @@
 # bagua
-Satellite blog page for Baguahome, oriental home decor & furnishings.
+Satellite blog site for Baguahome — Ba Zhai home feng shui and bagua map layout guide.
 
-This page shares home styling tips for oriental interior design, with a link to the official website.
+Pages:
+- index.html: Ba Zhai bagua map & home layout introduction
+- bathroom-fengshui.html: Bathroom feng shui, especially bathroom in wealth sector
+- l-shaped-house-fengshui.html: Feng shui for L-shaped irregular homes
+- wealth-area-fengshui.html: Bagua wealth sector rules and mistakes
 
-🔗 Live page: https://baguahome.github.io/bagua/
+🔗 Live site: https://baguahome.github.io/bagua/
 🔗 Official site: https://baguahome.co/
 
-Keywords: oriental home decor, oriental furniture, modern oriental interior, home styling tips
+Keywords: Ba Zhai feng shui, bagua map home layout, bathroom feng shui, L-shaped house feng shui, wealth sector feng shui, home feng shui guide
